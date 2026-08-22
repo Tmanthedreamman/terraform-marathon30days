@@ -6,3 +6,6 @@ LICENSE.txt
 
 #Auto maintained file
 *.hcl
+
+#Auto-generate files describing terraform state
+*.tfstate*
