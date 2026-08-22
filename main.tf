@@ -4,7 +4,7 @@ provider "aws" {
 
 #Create S3 bucket
 resource "aws_s3_bucket" "bucket_1" {
-  bucket = "my-tf-test-bucket_TG2480"
+  bucket = "my-tf-test-bucket-tg2480"
 
   tags = {
     Name        = "My bucket"
